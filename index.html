@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cyber Scam Awareness</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#0b0b0b;
+  color:#fff;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.wrapper{
+  max-width:440px;
+  width:94%;
+}
+.card{
+  background:#111;
+  border-radius:16px;
+  padding:20px;
+  margin-bottom:14px;
+  box-shadow:0 0 30px rgba(255,0,0,0.25);
+  animation:float 3s ease-in-out infinite;
+}
+@keyframes float{
+  50%{transform:translateY(-6px);}
+}
+h2{
+  color:#ff4444;
+  animation:blink 1s infinite;
+}
+@keyframes blink{
+  50%{opacity:.4;}
+}
+p{font-size:14px;color:#ddd;}
+button{
+  background:linear-gradient(90deg,#ff0033,#ff6600);
+  border:none;
+  color:#fff;
+  padding:9px 16px;
+  border-radius:999px;
+  cursor:pointer;
+  font-weight:bold;
+  animation:shake .15s infinite;
+}
+@keyframes shake{
+  25%{transform:translateX(-2px);}
+  50%{transform:translateX(2px);}
+  75%{transform:translateX(-2px);}
+}
+.safe{color:#4caf50;font-weight:bold}
+.danger{color:#ff5252;font-weight:bold}
+.hidden{display:none;}
+.footer{
+  text-align:center;
+  font-size:12px;
+  color:#aaa;
+  margin-top:15px;
+}
+a{color:#4cafef;text-decoration:none;}
+a:hover{text-decoration:underline;}
+</style>
+</head>
+
+<body>
+<div class="wrapper">
+
+<!-- SCAM 1 -->
+<div class="card" id="s1">
+<h2>🎁 YOU WON A FREE PHONE</h2>
+<p>Congratulations! Claim your prize now.</p>
+<button onclick="reveal('s1')">CLAIM NOW</button>
+</div>
+<div class="card hidden" id="s1r">
+<p class="danger">❌ This was a scam!</p>
+<p>Scammers use fake gifts to create excitement.</p>
+<p class="safe">✔ Never trust free prizes online.</p>
+</div>
+
+<!-- SCAM 2 -->
+<div class="card" id="s2">
+<h2>🔔 KYC UPDATE REQUIRED</h2>
+<p>Your bank account will be blocked today.</p>
+<button onclick="reveal('s2')">UPDATE NOW</button>
+</div>
+<div class="card hidden" id="s2r">
+<p class="danger">❌ Fake KYC message</p>
+<p>Banks never ask KYC details via links.</p>
+<p class="safe">✔ Visit official bank branch/app.</p>
+</div>
+
+<!-- SCAM 3 -->
+<div class="card" id="s3">
+<h2>🔐 OTP VERIFICATION</h2>
+<p>Share OTP to stop suspicious activity.</p>
+<button onclick="reveal('s3')">SEND OTP</button>
+</div>
+<div class="card hidden" id="s3r">
+<p class="danger">❌ OTP Fraud</p>
+<p>No company asks OTP on call or message.</p>
+<p class="safe">✔ OTP is private like ATM PIN.</p>
+</div>
+
+<!-- SCAM 4 -->
+<div class="card" id="s4">
+<h2>💼 JOB OFFER CONFIRMED</h2>
+<p>Pay ₹199 registration to start job.</p>
+<button onclick="reveal('s4')">PAY NOW</button>
+</div>
+<div class="card hidden" id="s4r">
+<p class="danger">❌ Job Scam</p>
+<p>Real companies never ask for money.</p>
+<p class="safe">✔ Verify company officially.</p>
+</div>
+
+<div class="footer">
+Learn more: <a href="https://www.wnscarefoundation.org" target="_blank">WNS Care Foundation</a><br>
+Created by <b>VAIBHAV DUBEY</b> | Reg No: <b>12417350</b>
+</div>
+
+</div>
+
+<script>
+function reveal(id){
+  document.getElementById(id).classList.add("hidden");
+  document.getElementById(id+"r").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
